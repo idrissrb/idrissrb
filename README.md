@@ -5,6 +5,12 @@
 <p>
   <img src="https://img.shields.io/badge/Open%20to-DevOps%20%2F%20Cloud%20Internship-2ea44f?style=for-the-badge&logo=rocket&logoColor=white" alt="Open to DevOps internship" />
   <img src="https://img.shields.io/badge/Based%20in-Tunisia%20🇹🇳-E70013?style=for-the-badge" alt="Tunisia" />
+  <img src="https://img.shields.io/badge/Student%20at-INSAT-003366?style=for-the-badge" alt="INSAT" />
+</p>
+
+<p>
+  <a href="https://www.linkedin.com/in/idriss-rabeh/"><img src="https://img.shields.io/badge/LinkedIn-Idriss%20Rebah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:idrissrebah88@gmail.com"><img src="https://img.shields.io/badge/Email-idrissrebah88%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=idrissrb&label=Profile%20views&color=2496ED&style=flat" alt="Profile views" />
@@ -15,7 +21,7 @@
 
 ## 👨‍💻 About me
 
-I'm a **4th-year Networks & Telecommunications engineering student (RT4)** from Tunisia, focused on **DevOps and Cloud**.
+I'm a **4th-year Networks & Telecommunications engineering student (RT4) at [INSAT](https://insat.rnu.tn)** (Institut National des Sciences Appliquées et de Technologie, Tunis), focused on **DevOps and Cloud**.
 I like turning applications into reproducible, automated, observable systems: containerizing them, wiring them into CI/CD pipelines and deploying them on cloud servers.
 
 - 🎯 **Looking for:** a **DevOps / Cloud internship**
