@@ -28,7 +28,6 @@ I like turning applications into reproducible, automated, observable systems: co
 - **Hands-on with:** Docker & Compose, Jenkins, GitHub Actions, Linux servers, Prometheus & Grafana
 - **Networking background:** 5G core (free5GC), LTE/EPC simulation (ns-3), Wireshark: I understand what happens *under* the containers
 - **Currently learning:** Kubernetes, Terraform and AWS
-- **Ask me about:** Docker networking, CI/CD pipelines, 5G/LTE architecture
 
 ---
 
