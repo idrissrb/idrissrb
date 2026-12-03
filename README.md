@@ -77,15 +77,3 @@ I like turning applications into reproducible, automated, observable systems: co
 | **[coffee-qr](https://github.com/idrissrb/coffee-qr)** | QR-code ordering + staff PWA + POS agent for a real coffee shop: a monorepo with a Dockerized database and CI | TypeScript · PostgreSQL · Docker · GitHub Actions |
 | **[job-search-portal](https://github.com/idrissrb/job-search-portal)** | Team project: scrapes Tunisian job boards and classifies offers into 15 domains with ML (I built the ML models: macro-F1 0.79) | Python · scikit-learn · FastAPI · React |
 | **[ns3-lte-epc-handover-simulation](https://github.com/idrissrb/ns3-lte-epc-handover-simulation)** | LTE/EPC simulations in ns-3.48: GTP-U, throughput vs distance & mobility, X2 handover | ns-3 · C++ · LaTeX |
-
----
-
-## GitHub stats
-
-<div align="center">
-
-<img src="./stats.svg" alt="GitHub stats" />
-
-</div>
-
-
