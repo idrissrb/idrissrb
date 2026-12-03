@@ -79,8 +79,10 @@ I like turning applications into reproducible, automated, observable systems: co
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=idrissrb&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=idrissrb&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" />
+
+<img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats" />
+<img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" />
 
 <img src="https://streak-stats.demolab.com?user=idrissrb&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
