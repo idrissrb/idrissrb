@@ -102,10 +102,3 @@ I like turning applications into reproducible, automated, observable systems: co
 
 ---
 
-<div align="center">
-
-📫 **Recruiting for a DevOps / Cloud internship?** Open an issue on this repo or reach out via my GitHub profile, I'd love to talk.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=2496ED&height=100&section=footer" width="100%" alt="footer" />
-
-</div>
