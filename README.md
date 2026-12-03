@@ -84,12 +84,7 @@ I like turning applications into reproducible, automated, observable systems: co
 
 <div align="center">
 
-<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" />
-
-<img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats" />
-<img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" />
-
-<img src="https://streak-stats.demolab.com?user=idrissrb&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="./stats.svg" alt="GitHub stats" />
 
 </div>
 
