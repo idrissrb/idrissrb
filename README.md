@@ -1,17 +1,14 @@
 
 ## Hi, I'm Idriss
 
-
-I'm a **4th-year Networks & Telecommunications engineering student (RT4) at [INSAT](https://insat.rnu.tn)** (Institut National des Sciences Appliquées et de Technologie, Tunis), focused on **DevOps and Cloud**.
+I'm a **4th-year Networks & Telecommunications engineering student (RT4) at [INSAT](https://insat.rnu.tn)** (Institut National des Sciences Appliquées et de Technologie, Tunis), with a strong interest in **DevOps and Cloud**.
 I like turning applications into reproducible, automated, observable systems: containerizing them, wiring them into CI/CD pipelines and deploying them on cloud servers.
 
-- **Looking for:** a **DevOps / Cloud internship**
 - **Hands-on with:** Docker & Compose, Jenkins, GitHub Actions, Linux servers, Prometheus & Grafana
 - **Networking background:** 5G core (free5GC), LTE/EPC simulation (ns-3), Wireshark: I understand what happens *under* the containers
 - **Currently learning:** Kubernetes, Terraform and AWS
 
 ---
-
 ## Tech stack
 
 **DevOps & Cloud**
